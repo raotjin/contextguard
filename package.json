@@ -1,0 +1,32 @@
+{
+  "name": "contextguard-cli",
+  "version": "0.1.0",
+  "description": "Offline token budgets and conservative context trimming for AI coding agents",
+  "type": "module",
+  "bin": {
+    "contextguard": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check src/core.js && node --check src/cli.js && node --check test/cli.test.js && node --check test/pack.js",
+    "test": "node --test test/cli.test.js",
+    "test:pack": "node test/pack.js"
+  },
+  "dependencies": {
+    "gpt-tokenizer": "4.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raotjin/contextguard.git"
+  },
+  "license": "MIT"
+}

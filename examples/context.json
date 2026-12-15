@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "segments": [
+    {
+      "id": "objective",
+      "text": "Fix the regression that makes export return an empty result."
+    },
+    {
+      "id": "constraints",
+      "text": "Preserve the API shape. Do not edit unrelated files. Add a failing test before the fix."
+    },
+    {
+      "id": "stack-trace",
+      "text": "Export regression: expected two records, got zero. The first failing check is export.test.js at line 42.",
+      "required": false,
+      "priority": 100
+    },
+    {
+      "id": "same-trace",
+      "text": "Export regression: expected two records, got zero. The first failing check is export.test.js at line 42.",
+      "required": false,
+      "priority": 25
+    },
+    {
+      "id": "build-log",
+      "file": "build.log.txt",
+      "required": false,
+      "priority": 5
+    }
+  ]
+}
